@@ -1,0 +1,33 @@
+{
+    "id": "gen-1748241789-PxDH3l2ha22sgQv1VbuJ", 
+    "provider": "Azure", 
+    "model": "openai/gpt-4o-mini",
+    "object": "chat.completion", 
+    "created": 1748241789, 
+    "choices": [
+        {
+            "logprobs": null, 
+            "finish_reason": "stop", 
+            "native_finish_reason": "stop", 
+            "index": 0, 
+            "message": {
+                "role": "assistant", 
+                "content": "The image depicts a serene natural landscape featuring a wooden pathway or boardwalk that stretches through a lush green field. The grass is tall and vibrant, with some patches of wildflowers and bushes visible at the edges. In the background, there are trees and possibly more vegetation, under a clear blue sky adorned with wispy clouds. The overall scene conveys a sense of tranquility and natural beauty, suggesting it could be part of a park or nature reserve.", 
+                "refusal": null, 
+                "reasoning": null
+            }
+        }
+    ], 
+    "system_fingerprint": "fp_7a53abb7a2", 
+    "usage": {
+            "prompt_tokens": 36848, 
+            "completion_tokens": 89, 
+            "total_tokens": 36937, 
+            "prompt_tokens_details": {
+                "cached_tokens": 0
+            }, 
+            "completion_tokens_details": {
+                "reasoning_tokens": 0
+            }
+    }
+}
